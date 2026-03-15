@@ -1,0 +1,453 @@
+[
+    {
+        "key": "group_manual_video",
+        "title": "Видео для отзыва (только поле)",
+        "fields": [
+            {
+                "key": "field_country",
+                "label": "Страна",
+                "name": "country",
+                "aria-label": "",
+                "type": "text",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_city",
+                "label": "Город",
+                "name": "city",
+                "aria-label": "",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "50",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_video_url",
+                "label": "Видео",
+                "name": "video",
+                "aria-label": "",
+                "type": "url",
+                "instructions": "Ссылка на загруженное видео .mp4 (автоматически подставляется при добавлении отзыва)",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "review"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": false,
+        "display_title": ""
+    },
+    {
+        "key": "group_video_upload_admin",
+        "title": "Загрузка видео для модераторов",
+        "fields": [
+            {
+                "key": "field_video_upload",
+                "label": "Загрузить видео (заменить)",
+                "name": "video_upload",
+                "aria-label": "",
+                "type": "file",
+                "instructions": "Загрузите новый .mp4-файл — ссылка в поле 'Видео' обновится автоматически.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "url",
+                "library": "all",
+                "mime_types": "mp4",
+                "min_size": 0,
+                "max_size": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "review"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": false,
+        "display_title": ""
+    },
+    {
+        "key": "group_review_fields",
+        "title": "Отзыв",
+        "fields": [
+            {
+                "key": "field_product",
+                "label": "Продукт",
+                "name": "product",
+                "aria-label": "",
+                "type": "select",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "choices": {
+                    "Активатор клеток": "Активатор клеток",
+                    "Стельки WHIEDA": "Стельки WHIEDA",
+                    "Биоэлектромассажёр": "Биоэлектромассажёр",
+                    "Набор для суставов": "Набор для суставов",
+                    "Гель восстанавливающий": "Гель восстанавливающий"
+                },
+                "multiple": 0,
+                "allow_null": 0,
+                "default_value": false,
+                "ui": 0,
+                "ajax": 0,
+                "placeholder": "",
+                "return_format": "value",
+                "create_options": 0,
+                "save_options": 0
+            },
+            {
+                "key": "field_disease",
+                "label": "Проблема",
+                "name": "disease",
+                "aria-label": "",
+                "type": "checkbox",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "choices": {
+                    "Головная боль": "Головная боль",
+                    "Боли в суставах": "Боли в суставах",
+                    "Атопический дерматит": "Атопический дерматит",
+                    "ДЦП": "ДЦП",
+                    "Варикоз": "Варикоз",
+                    "Кожные высыпания": "Кожные высыпания",
+                    "Папилломы": "Папилломы",
+                    "Морщины и обвисание": "Морщины и обвисание",
+                    "Слабый иммунитет": "Слабый иммунитет",
+                    "Шрамы и рубцы": "Шрамы и рубцы",
+                    "Псориаз": "Псориаз",
+                    "Облысение": "Облысение",
+                    "Сыпь": "Сыпь",
+                    "Хроническая усталость": "Хроническая усталость",
+                    "Лишний вес": "Лишний вес",
+                    "Нарушения сна": "Нарушения сна",
+                    "Другое (указать)": "Другое (указать)"
+                },
+                "layout": "vertical",
+                "default_value": [],
+                "allow_custom": 0,
+                "save_custom": 0,
+                "toggle": 0,
+                "return_format": "value",
+                "custom_choice_button_text": "Добавить новый выбор"
+            },
+            {
+                "key": "field_text",
+                "label": "Описание результата",
+                "name": "text",
+                "aria-label": "",
+                "type": "textarea",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "new_lines": "",
+                "maxlength": "",
+                "placeholder": "",
+                "rows": ""
+            },
+            {
+                "key": "field_video",
+                "label": "Ссылка на видео",
+                "name": "video",
+                "aria-label": "",
+                "type": "url",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "placeholder": ""
+            },
+            {
+                "key": "field_video_title",
+                "label": "Название видео",
+                "name": "video_title",
+                "aria-label": "",
+                "type": "text",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "default_value": "",
+                "maxlength": "",
+                "placeholder": "",
+                "prepend": "",
+                "append": ""
+            },
+            {
+                "key": "field_photo_1",
+                "label": "Фото 1",
+                "name": "photo_1",
+                "aria-label": "",
+                "type": "image",
+                "instructions": "",
+                "required": 1,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": 0,
+                "min_height": 0,
+                "min_size": 0,
+                "max_width": 0,
+                "max_height": 0,
+                "max_size": 0,
+                "mime_types": ""
+            },
+            {
+                "key": "field_photo_2",
+                "label": "Фото 2",
+                "name": "photo_2",
+                "aria-label": "",
+                "type": "image",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": 0,
+                "min_height": 0,
+                "min_size": 0,
+                "max_width": 0,
+                "max_height": 0,
+                "max_size": 0,
+                "mime_types": ""
+            },
+            {
+                "key": "field_photo_3",
+                "label": "Фото 3",
+                "name": "photo_3",
+                "aria-label": "",
+                "type": "image",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": 0,
+                "min_height": 0,
+                "min_size": 0,
+                "max_width": 0,
+                "max_height": 0,
+                "max_size": 0,
+                "mime_types": ""
+            },
+            {
+                "key": "field_photo_4",
+                "label": "Фото 4",
+                "name": "photo_4",
+                "aria-label": "",
+                "type": "image",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": 0,
+                "min_height": 0,
+                "min_size": 0,
+                "max_width": 0,
+                "max_height": 0,
+                "max_size": 0,
+                "mime_types": ""
+            },
+            {
+                "key": "field_photo_5",
+                "label": "Фото 5",
+                "name": "photo_5",
+                "aria-label": "",
+                "type": "image",
+                "instructions": "",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "return_format": "array",
+                "preview_size": "medium",
+                "library": "all",
+                "min_width": 0,
+                "min_height": 0,
+                "min_size": 0,
+                "max_width": 0,
+                "max_height": 0,
+                "max_size": 0,
+                "mime_types": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "review"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": [],
+        "active": true,
+        "description": "",
+        "show_in_rest": false,
+        "display_title": ""
+    },
+    {
+        "key": "group_delete_video",
+        "title": "Удаление видео для отзыва",
+        "fields": [
+            {
+                "key": "field_delete_video",
+                "label": "Удалить видео",
+                "name": "delete_video",
+                "aria-label": "",
+                "type": "true_false",
+                "instructions": "Удалит текущий видеофайл и очистит поле 'Видео' при сохранении записи.",
+                "required": false,
+                "conditional_logic": false,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "message": "",
+                "default_value": false,
+                "ui": true,
+                "ui_on_text": "",
+                "ui_off_text": ""
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "review"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "",
+        "show_in_rest": false,
+        "display_title": ""
+    }
+]
